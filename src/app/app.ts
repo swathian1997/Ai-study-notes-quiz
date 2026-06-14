@@ -1,9 +1,13 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+
+import { Navbar } from './navbar/navbar';
+import { Upload } from './upload/upload';
+import { Notes } from './notes/notes';
+import { Quiz } from './quiz/quiz';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [ Navbar, Upload, Notes, Quiz],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

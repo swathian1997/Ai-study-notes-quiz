@@ -1,0 +1,9 @@
+<h3>Generate Quiz</h3>
+<button (click)="generateQuiz()">Generate Quiz</button>
+@if(questions.length > 0){
+    <ul>
+        @for (question of questions; track question){
+            <li>{{ question }}</li>
+        } 
+    </ul>
+}

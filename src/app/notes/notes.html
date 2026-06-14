@@ -1,0 +1,13 @@
+
+<h3>Generate Notes</h3>
+<button (click)="generateNotes()">Generate Notes</button>
+
+    @if(notes.length > 0){
+        <ul>
+            @for(note of notes; track note){
+                <li>{{ note }}</li>
+            }
+        </ul>
+    }
+
+
