@@ -1,4 +1,6 @@
-<h3>Upload study materials</h3>
+
+<h2>Upload study materials</h2>
+<p>Upload a PDF file to generate study notes.</p>
 <input type="file" 
        accept=".pdf" 
        (change)="onFileSelected($event)">
@@ -9,7 +11,7 @@
            <!-- <p> <strong>Name:</strong> {{studyService.studyData.fileName}}</p>
            <p><strong>Size:</strong> {{studyService.studyData.file?.size}} bytes</p>
            <p><strong>Type:</strong> {{studyService.studyData.file?.type}}</p> -->
-           <textarea rows="10" cols="80">{{ studyService.studyData.extractedText }}</textarea>
+           <textarea rows="10" [value]="studyService.studyData.extractedText"></textarea>
         </div>
         <button (click)="extractPdfText()">Extract PDF Text</button>
         

@@ -1,13 +1,20 @@
+<!-- <h2>📝 Generated Notes</h2>
 
-<h3>Generate Notes</h3>
-<button (click)="generateNotes()">Generate Notes</button>
+<p>Count: {{ studyService.studyData.notes.length }}</p>
 
-    @if(notes.length > 0){
-        <ul>
-            @for(note of notes; track note){
-                <li>{{ note }}</li>
-            }
-        </ul>
-    }
+@if(studyService.studyData.notes.length > 0){
 
+<ul>
+  @for(note of studyService.studyData.notes; track note){
+    <li>{{ note }}</li>
+  }
+</ul>
 
+}
+@else{
+  <p>No notes generated yet.</p>
+} -->
+
+<h1>TEST NOTES</h1>
+<p>COUNT : {{ studyService.studyData.notes.length }}</p>
+<pre> {{ studyService.studyData.notes | json }}</pre>

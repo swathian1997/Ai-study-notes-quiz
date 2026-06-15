@@ -7,6 +7,7 @@ import { Quiz } from './quiz/quiz';
 
 @Component({
   selector: 'app-root',
+  standalone: true,
   imports: [ Navbar, Upload, Notes, Quiz],
   templateUrl: './app.html',
   styleUrl: './app.css'
